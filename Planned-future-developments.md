@@ -1,4 +1,4 @@
-# Planned future developments:
+# To do list:
 
 1. Functions to work with data aggregated into weekly counts
 
