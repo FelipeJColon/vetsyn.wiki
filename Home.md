@@ -15,12 +15,12 @@ require(vetsyn)
 
 
 # Getting started with your data
-# This tutorial assumed your data are to be monitored DAILY
+# This tutorial assumes your data are to be monitored DAILY
 # For weekly monitoring see the correspondent Wiki page (in construction)
 
 ## Raw data
 
-This assumes the user has acces to some **data which contains events to be monitored**, and which comes in the format of a **flat table**. Observations do not need to be unique per row. 
+This assumes the user has access to some **data which contains events to be monitored**, and which comes in the format of a **flat table**. Observations do not need to be unique per row. 
 
 You can work through this tutorial with the data provided as part of the package. 
 
