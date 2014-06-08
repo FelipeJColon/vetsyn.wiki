@@ -15,6 +15,8 @@ require(vetsyn)
 
 
 # Getting started with your data
+# This tutorial assumed your data are to be monitored DAILY
+# For weekly monitoring see the correspondent Wiki page (in construction)
 
 ## Raw data
 
