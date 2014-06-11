@@ -10,4 +10,4 @@ require(vetsyn)
 ```
 
 
-###### All functions described in the tutorial are now also available for data to be monitored WEEKLY. A tutorial will be available soon, in the mean time you can consult the help for the package, where all functions are fully documented with examples.
+###### All functions described in the tutorial available in the main page (HOME) are now also available for data to be monitored WEEKLY. A tutorial will be available soon, in the mean time you can consult the help for the package, where all functions are fully documented with examples.
