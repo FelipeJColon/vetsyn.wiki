@@ -10,10 +10,4 @@ require(vetsyn)
 ```
 
 
-# Getting started with your data
-
-## Raw data
-
-
-
-(in construction)
+###### All functions described in the tutorial are now also available for data to be monitored WEEKLY. A tutorial will be available soon, in the mean time you can consult the help for the package, where all functions are fully documented with examples.
