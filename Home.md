@@ -13,6 +13,7 @@ install_github("vetsyn",username="nandadorea")
 require(vetsyn)
 ```
 
+### The tutorial below is for DAILY monitoring of data. All functions are now also available for data to be monitored WEEKLY. A tutorial will be available soon, in the mean time you can consult the help for the package, where all functions are fully documented with examples.
 
 # Getting started with your data
 # This tutorial assumes your data are to be monitored DAILY
