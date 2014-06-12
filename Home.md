@@ -63,7 +63,7 @@ _**syndromic**_ is a S4 class, which means the object is divided in slots that c
 * __@UCL__ - _t x S x A dimensions_: besides storing the alarm (whether there was detection or not), the user can also store the minimum number of events (_upper control limit_) that would have generated an alarm, per day and syndrome, for each algorithm (provided that a specific detection limit is given for each algorithm).
 * __@LCL__ - _t x S x A dimensions_: when using algorithms that are able to detect DECREASES in the expected number of observations, besides storing the alarm (whether there was detection or not), the user can also store the maximim number of events (_lower control limit_) that would have generated an alarm, per day and syndrome, for each algorithm (provided that a specific detection limit is given for each algorithm).
 
-It is expected that the construction of a _**syndromic object**_ starts when the user has only the flat table of data, which means that the only data available from the beginning are those that go into the slots _@observed_ and _@dates_. The user can have those data already formatted in a matrix and data-frame format, respectively, in which case they can use directly the function _syndromic()_.
+It is expected that the construction of a _**syndromic object**_ starts when the user has only the flat table of data, which means that the only data available from the beginning are those that go into the slots _@observed_ and _@dates_. The user can have those data already formatted in a matrix and data-frame format, respectively, in which case they can use directly the function _syndromicD()_.
 
 
 
@@ -73,7 +73,7 @@ my.syndromic <- syndromicD(observed,min.date="03/01/2011",max.date="28/05/2013")
 ```
 
 If the dates are left blank, the user can use the function
-      **setDates <-**
+      **setDatesD <-**
 to give a full, customized data-frame for the slots _@dates_. This will work as long as said data-frame has the exact same number of rows as the matrix provided for _@observed_.
 
 However, the user can take maximum advantage of the package by using its functions to convert the raw (classified) data into a formatted matrix to go into _@observed_. For that, one would use the function *raw_to_syndromicD()*. 
