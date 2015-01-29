@@ -9,7 +9,8 @@ We intend to keep the package in GitHub in order to encourage collaboration. Use
 ```{r load.package}
 #install.packages("devtools")
 library(devtools)
-install_github("nandadorea/vetsyn")
+
+install_github("vetsyn",username="nandadorea")
 require(vetsyn)
 ```
 
