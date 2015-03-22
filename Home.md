@@ -10,7 +10,7 @@ We intend to keep the package in GitHub in order to encourage collaboration. Use
 #install.packages("devtools")
 library(devtools)
 
-install_github("vetsyn",username="nandadorea")
+install_github("nandadorea/vetsyn")
 require(vetsyn)
 ```
 
