@@ -10,7 +10,7 @@ Install and load the package:
 #install.packages("devtools")
 library(devtools)
 
-install_github("vetsyn",username="nandadorea")
+install_github("nandadorea/vetsyn")
 require(vetsyn)
 
 
@@ -713,5 +713,4 @@ syndromic_page(x=my.syndromic,
                  scale=9) 
 getwd()
 ```
-
 
